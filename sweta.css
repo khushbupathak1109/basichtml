@@ -1,0 +1,25 @@
+* {
+    background-color: cyan;
+    font-size: 24px;
+  }
+  .head1 {
+    color: white;
+    background-color: black;
+  }
+
+  .para1 {
+    color: blue;
+  }
+
+  .span1 {
+    background-color: yellow;
+  }
+
+  .sweta {
+    background-color: pink;
+    font-size: 32px;
+  }
+
+  #head2 {
+    color: brown;
+  }
